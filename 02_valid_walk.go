@@ -2,10 +2,38 @@ package main
 
 import "fmt"
 
+/*
+PROBLEM: Valid 10 Minute Walk
+
+You live in the city of Cartesia where all roads are laid out in a perfect grid.
+You arrived ten minutes too early to an appointment, so you decided to take the
+opportunity to go for a short walk.
+
+The city provides its citizens with a Walk Generating App on their phones.
+Everytime you press the button it sends you an array of one-letter strings
+representing directions to walk (e.g. ['n', 's', 'w', 'e']).
+
+You always walk only a single block for each letter (direction) and you know it
+takes you one minute to traverse one city block.
+
+Task:
+Create a function that will return true if the walk the app gives you will take
+you exactly ten minutes (you don't want to be early or late!) and will, of course,
+return you to your starting point. Return false otherwise.
+
+Note: You will always receive a valid array containing a random assortment of
+direction letters ('n', 's', 'e', or 'w'). It will never give you an empty array.
+
+Examples:
+['n','s','n','s','n','s','n','s','n','s'] → true
+  (10 steps, returns to start)
+['n','n','n','s','n','s','n','s','n','s'] → false
+  (10 steps but doesn't return to start)
+['n','s','e','w'] → false
+  (returns to start but only 4 minutes)
+*/
+
 // IsValidWalk checks if a walk takes exactly 10 minutes and returns to start
-// You live in Cartesia where roads are in a perfect grid.
-// Each direction takes 1 minute to walk one block.
-// Return true if walk is exactly 10 minutes AND returns you to starting point.
 func IsValidWalk(walk []rune) bool {
 	// Must be exactly 10 blocks (10 minutes)
 	if len(walk) != 10 {

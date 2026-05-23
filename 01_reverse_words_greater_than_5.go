@@ -5,6 +5,25 @@ import (
 	"strings"
 )
 
+/*
+PROBLEM: Reverse Words Greater Than or Equal to 5 Characters
+
+Given a string, reverse only the words that have 5 or more characters.
+Words with fewer than 5 characters should remain unchanged.
+
+Examples:
+- "ashu is bestid" → "ashu is ditseb"
+  (only "bestid" is >= 5 chars, so it gets reversed)
+- "hello world" → "olleh dlrow"
+  (both "hello" and "world" are >= 5 chars)
+- "hi there friend" → "hi ereht dneirf"
+  ("hi" stays, "there" and "friend" are reversed)
+
+Task:
+Write a function that takes a string and returns a new string with only
+words of length >= 5 reversed, while preserving the original word order.
+*/
+
 // Reverse reverses a string
 func Reverse(s string) string {
 	runes := []rune(s)
